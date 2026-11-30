@@ -92,18 +92,11 @@ A aplicação desenvolvida com Streamlit disponibiliza:
 ```text
 CyberGuard-ML/
 ├── data/
-│   ├── UNSW_NB15_training-set.csv
-│   └── UNSW_NB15_testing-set.csv
-│
-├── models/
-│   └── cyberguard_model.joblib
-│
+├── models/              # Gerada após o treinamento
 ├── reports/
 │   └── results.json
-│
 ├── src/
 │   └── train.py
-│
 ├── app.py
 ├── requirements.txt
 └── README.md
